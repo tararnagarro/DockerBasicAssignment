@@ -1,0 +1,6 @@
+@DocketBasicAssignmentAdditional_HostAddress = http://localhost:5054
+
+GET {{DocketBasicAssignmentAdditional_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

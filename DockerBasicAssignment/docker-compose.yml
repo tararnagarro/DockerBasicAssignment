@@ -1,0 +1,23 @@
+version: "1.0"
+
+# Services 
+services:
+  dockerbasicassignment:
+    image: abhinagarro/dockerbasicassignment
+    build:
+      context: ./DockerBasicAssignment
+    container_name: dockerbasicassignment
+    environment:
+      ASPNETCORE_HTTP_PORTS: 8080 
+    ports:
+      - "8080:8080"
+  
+  dockerbasicassignmentadditional:
+    image: abhinagarro/dockerbasicassignmentadditional
+    build:
+      context: ./DocketBasicAssignmentAdditional
+    container_name: dockerbasicassignmentadditional
+    environment: 
+      ASPNETCORE_HTTP_PORTS: 8081
+    ports:
+      - "8081:8081"
